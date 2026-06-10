@@ -1,0 +1,21 @@
+# Environment variables
+client/.env
+server/.env
+
+# Optional env variants
+client/.env.*
+server/.env.*
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+
+.env
+.env.*
